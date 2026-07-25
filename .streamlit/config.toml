@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#009688"          # Warna Teal Medis untuk tombol dan aksen
+backgroundColor = "#F7F9FA"      # Warna latar belakang abu-abu sangat muda yang bersih
+secondaryBackgroundColor = "#FFFFFF" # Warna latar belakang panel samping (putih bersih)
+textColor = "#2C3E50"            # Warna teks gelap yang nyaman dibaca
+font = "sans serif"              # Font standar yang tegas dan rapi
+
+[ui]
+disableSidebarNav = true
